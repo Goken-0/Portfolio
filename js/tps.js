@@ -323,7 +323,7 @@
             badge: "Virtualisation",
             categories: ["virtualisation", "linux"]
         },
-        // Les 6 étapes du Projet 1 (pfSense, AD, DFS, GPO, GLPI, Zabbix) ne sont plus
+        // Les 7 étapes du Projet 1 (pfSense, AD, DFS, GPO, GLPI, Zabbix, NAS OMV) ne sont plus
         // listées ici : elles forment un projet à part entière, présenté dans
         // la section « Projets » (carte #projet-pfsense d'index.html).
 
